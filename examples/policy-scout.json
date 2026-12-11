@@ -1,0 +1,46 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "policy-scout",
+  "name": "Policy Scout",
+  "organisation": "Small Business Desk (fictional)",
+  "owner": "Digital Services Officer",
+  "role": "Policy research",
+  "model": {
+    "name": "Llama 3.1 70B Instruct"
+  },
+  "provider": "OpenRouter",
+  "harness": "LangChain",
+  "quantization": "Provider default (FP8)",
+  "best_uses": [
+    "Answering questions on public rules",
+    "Summarising regulations",
+    "Drafting plain-language guides"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "documents.read",
+    "web.search"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send"
+    ],
+    "pii_minimised": true
+  },
+  "data": {
+    "residency": "cloud"
+  },
+  "audit": {
+    "log": "https://example.org/audit/policy-scout"
+  },
+  "issued": "2026-11-19",
+  "expires": "2027-05-18",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "7HXzXT2eeiCJoskiD3O9gTkdxa20Gke3pp2j_POlfb0",
+    "y": "jm0cDVX6kdUrvUL7GdD7dBv1zT-Jh7L1YgxkPfIdBJI"
+  },
+  "signature": "olmjSkDfPfdqwBOFem484rMF7lSj+dDyU9t4ineYRWDbMIUONw0lac6jWsCBPMq/CYzuxYpu0zI+m+rpo8nmIA=="
+}

@@ -1,0 +1,47 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "inbox-helper",
+  "name": "Inbox Helper",
+  "organisation": "Harbour Credit Union (fictional)",
+  "owner": "Member Services Manager",
+  "role": "Email triage",
+  "model": {
+    "name": "Claude Sonnet 5.5"
+  },
+  "provider": "Anthropic",
+  "harness": "Claude Agent SDK",
+  "quantization": "None (hosted, full precision)",
+  "best_uses": [
+    "Sorting member emails",
+    "Drafting replies for review",
+    "Spotting invoices and requests"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "email.read",
+    "email.draft"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send",
+      "payment"
+    ],
+    "pii_minimised": true
+  },
+  "data": {
+    "residency": "in-country"
+  },
+  "audit": {
+    "log": "https://example.org/audit/inbox-helper"
+  },
+  "issued": "2026-11-19",
+  "expires": "2027-05-18",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "mfu5ip7dvZ_Cg77ZR4AKWTdH-Us2b6qPRes0e-6kw9s",
+    "y": "-8mlKuD6tm9PnlLhY0-aIzw167SJwTCX39jMlTctFK8"
+  },
+  "signature": "vUMTcno/xrCWReAyIWAhrzeZQoz+mpcWixw/2k1RJJyJ5hUepAVQrAoVsb6IoKO4aSzmtESWOdLcw7dGBapZxA=="
+}

@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jde44/agent-cards/schema/agent-card.schema.json",
+  "title": "Agent Card",
+  "description": "A signed, machine-readable statement of who owns an AI agent, what runs it, what it can access, and which safeguards it follows. Spec v0.2.",
+  "type": "object",
+  "required": ["spec", "id", "name", "organisation", "owner", "model", "provider", "harness", "quantization", "best_uses", "scopes", "controls", "data", "audit", "issued", "expires", "public_key", "signature"],
+  "additionalProperties": false,
+  "properties": {
+    "spec": { "const": "agent-card/0.2" },
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$", "description": "Stable identifier for the agent." },
+    "name": { "type": "string", "minLength": 1, "maxLength": 64 },
+    "organisation": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "owner": { "type": "string", "maxLength": 128, "description": "Person or team accountable for the agent. Empty string means none named." },
+    "role": { "type": "string", "maxLength": 64, "description": "What the agent does, in a few words." },
+    "model": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "description": "Model name, or \"Undisclosed\"." },
+        "version": { "type": "string", "description": "Exact version, snapshot or date, if known." }
+      }
+    },
+    "provider": { "type": "string", "minLength": 1, "description": "Who serves the model: a vendor, a router, or \"Self-hosted\"." },
+    "harness": { "type": "string", "minLength": 1, "description": "Framework or runtime that drives the model, e.g. an agent SDK, LangGraph, or a custom loop." },
+    "quantization": { "type": "string", "minLength": 1, "description": "Precision the model runs at, e.g. \"None (full precision)\", \"FP8\", \"Q4_K_M (4-bit GGUF)\", or \"Unknown\"." },
+    "best_uses": { "type": "array", "items": { "type": "string", "minLength": 1, "maxLength": 120 }, "maxItems": 12 },
+    "best_uses_url": { "type": "string", "description": "Optional https link to a fuller description of what the agent is good at.", "pattern": "^(https://.+)?$" },
+    "scopes": { "type": "array", "items": { "type": "string", "pattern": "^[a-z0-9_]+\\.[a-z0-9_.]+$" }, "uniqueItems": true },
+    "controls": {
+      "type": "object",
+      "required": ["logging", "human_approval_for"],
+      "additionalProperties": true,
+      "properties": {
+        "logging": { "type": "boolean" },
+        "human_approval_for": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "pii_minimised": { "type": "boolean" }
+      }
+    },
+    "data": {
+      "type": "object",
+      "required": ["residency"],
+      "properties": { "residency": { "enum": ["local", "in-country", "cloud"] } }
+    },
+    "audit": {
+      "type": "object",
+      "required": ["log"],
+      "properties": { "log": { "type": "string", "description": "Where actions and checks are recorded." } }
+    },
+    "issued": { "type": "string", "format": "date" },
+    "expires": { "type": "string", "format": "date" },
+    "public_key": {
+      "type": "object",
+      "required": ["kty", "crv", "x", "y"],
+      "properties": { "kty": { "const": "EC" }, "crv": { "const": "P-256" }, "x": { "type": "string" }, "y": { "type": "string" } }
+    },
+    "signature": { "type": "string", "description": "Base64 ECDSA P-256 / SHA-256 signature (IEEE P1363 format) over the canonical JSON of every other field." }
+  }
+}

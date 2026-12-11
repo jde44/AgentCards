@@ -1,0 +1,46 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "invoice-bot",
+  "name": "Invoice Bot",
+  "organisation": "Island Supplies Ltd (fictional)",
+  "owner": "Finance Lead",
+  "role": "Accounts payable",
+  "model": {
+    "name": "Qwen3 8B Instruct"
+  },
+  "provider": "Self-hosted",
+  "harness": "LangGraph",
+  "quantization": "Q4_K_M (4-bit GGUF)",
+  "best_uses": [
+    "Reading invoices",
+    "Matching invoices to orders",
+    "Preparing payment requests"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "invoices.read",
+    "payments.request"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "payment"
+    ],
+    "pii_minimised": true
+  },
+  "data": {
+    "residency": "local"
+  },
+  "audit": {
+    "log": "https://example.org/audit/invoice-bot"
+  },
+  "issued": "2026-11-19",
+  "expires": "2027-05-18",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "Igllm9WhZ9gs11wX7skoqKAyNDxZlgc8MtsLnOdvK2k",
+    "y": "AyMt-lVXmo6PDujagZWQxqklwM51TvNMvtjusaBeQwA"
+  },
+  "signature": "hwdDcwBm8RJ5KUM4LCGiemwJBVh0hYKBy8qGEKN8dyhAj3DWEmQy003hWEKqsZPYezyi7CqlW+yksgAdCNPYgQ=="
+}
