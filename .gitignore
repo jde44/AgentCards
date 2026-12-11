@@ -1,0 +1,26 @@
+# Private keys never belong in this repository
+*.key.json
+*.key
+*.pem
+keys/
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# Build outputs (the committed sample binder in examples/sample-binder/ is intentional)
+out/
+binder.html
+binder.svg
+binder.pdf
+!examples/sample-binder/binder.html
+!examples/sample-binder/binder.svg
+.DS_Store

@@ -1,0 +1,50 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "calendar-cricket",
+  "name": "Calendar Cricket",
+  "organisation": "Harbour & Hive Co. (fictional)",
+  "owner": "Operations Team",
+  "role": "Scheduling",
+  "model": {
+    "name": "Gemma 3 12B",
+    "version": "2026-10"
+  },
+  "provider": "Self-hosted",
+  "harness": "Custom Python loop",
+  "quantization": "FP8",
+  "best_uses": [
+    "Finding meeting slots",
+    "Sending invites after approval",
+    "Rescheduling clashes"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "calendar.read",
+    "calendar.write",
+    "email.draft"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send",
+      "payment",
+      "delete"
+    ],
+    "pii_minimised": true
+  },
+  "data": {
+    "residency": "in-country"
+  },
+  "audit": {
+    "log": "https://example.org/audit/calendar-cricket"
+  },
+  "issued": "2026-12-01",
+  "expires": "2027-12-01",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "NUUYgmyAM9oM8Txa9CncHO8NruNpA3eqvwMVq7S9qBU",
+    "y": "V60odi3tohbrqt7cw3a7rFP3IzFyHETZlY2gUP-y4OQ"
+  },
+  "signature": "5ZWmbC7W3vF+7MpCdS74GqL4B9dCJn9pKESapTZ2Qy7lDd8kLJ9BWc0Fi7F2yr3VSFuhV9pVQRHgOrX9E9UyLg=="
+}

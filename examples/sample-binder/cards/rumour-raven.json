@@ -1,0 +1,44 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "rumour-raven",
+  "name": "Rumour Raven",
+  "organisation": "Harbour & Hive Co. (fictional)",
+  "owner": "",
+  "role": "Social listening",
+  "model": {
+    "name": "Mistral Small 3"
+  },
+  "provider": "Example Cloud AI (fictional)",
+  "harness": "Agent SDK",
+  "quantization": "Unknown",
+  "best_uses": [
+    "Summarising public mentions",
+    "Spotting trending complaints"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "web.read"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send"
+    ],
+    "pii_minimised": false
+  },
+  "data": {
+    "residency": "cloud"
+  },
+  "audit": {
+    "log": "https://example.org/audit/rumour-raven"
+  },
+  "issued": "2026-07-01",
+  "expires": "2027-07-01",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "NUUYgmyAM9oM8Txa9CncHO8NruNpA3eqvwMVq7S9qBU",
+    "y": "V60odi3tohbrqt7cw3a7rFP3IzFyHETZlY2gUP-y4OQ"
+  },
+  "signature": "0cnXybLX0hvhDfcVGUpOadFZ+gEhbM/LrxYJqg+yqV9vpGek3ezquFaUBf7YczIDbvIH7V7uBjuAk9i7zmRwaQ=="
+}

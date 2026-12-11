@@ -1,0 +1,47 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "inbox-owl",
+  "name": "Inbox Owl",
+  "organisation": "Harbour & Hive Co. (fictional)",
+  "owner": "Office Manager",
+  "role": "Inbox triage",
+  "model": {
+    "name": "Llama 3.1 8B Instruct"
+  },
+  "provider": "Example Cloud AI (fictional)",
+  "harness": "LangGraph",
+  "quantization": "None (full precision)",
+  "best_uses": [
+    "Sorting the shared inbox",
+    "Drafting replies for review",
+    "Flagging urgent messages"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "email.read",
+    "email.draft"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send",
+      "delete"
+    ],
+    "pii_minimised": false
+  },
+  "data": {
+    "residency": "cloud"
+  },
+  "audit": {
+    "log": "https://example.org/audit/inbox-owl"
+  },
+  "issued": "2026-08-15",
+  "expires": "2027-08-15",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "NUUYgmyAM9oM8Txa9CncHO8NruNpA3eqvwMVq7S9qBU",
+    "y": "V60odi3tohbrqt7cw3a7rFP3IzFyHETZlY2gUP-y4OQ"
+  },
+  "signature": "aAtgyfIm6bB1fyVkXajURCGqJZKCv5LZTLxegw6qCbr8hO3QLRSlrp7cY84WhnEnTAx4IfH3cQFHE4uHSp3SfA=="
+}

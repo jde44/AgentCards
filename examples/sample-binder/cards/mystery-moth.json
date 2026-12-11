@@ -1,0 +1,41 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "mystery-moth",
+  "name": "Mystery Moth",
+  "organisation": "Harbour & Hive Co. (fictional)",
+  "owner": "Marketing Team",
+  "role": "Content drafts",
+  "model": {
+    "name": "Undisclosed"
+  },
+  "provider": "Undisclosed",
+  "harness": "Vendor-hosted assistant",
+  "quantization": "Unknown",
+  "best_uses": [],
+  "best_uses_url": "https://example.org/agents/mystery-moth",
+  "scopes": [
+    "docs.draft"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send"
+    ],
+    "pii_minimised": false
+  },
+  "data": {
+    "residency": "cloud"
+  },
+  "audit": {
+    "log": "https://example.org/audit/mystery-moth"
+  },
+  "issued": "2026-10-10",
+  "expires": "2027-10-10",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "NUUYgmyAM9oM8Txa9CncHO8NruNpA3eqvwMVq7S9qBU",
+    "y": "V60odi3tohbrqt7cw3a7rFP3IzFyHETZlY2gUP-y4OQ"
+  },
+  "signature": "gHHzTbtUROAXRxJiD1u6xuAEP1dNq/HjHKLqJcGXdoCU9DyejzvM5TPs+wT63bAf/e97j7MFWjw/vMxQKjXi0A=="
+}

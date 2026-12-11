@@ -1,0 +1,47 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "archive-tortoise",
+  "name": "Archive Tortoise",
+  "organisation": "Harbour & Hive Co. (fictional)",
+  "owner": "Records Officer",
+  "role": "Document archiving",
+  "model": {
+    "name": "Gemma 3 12B"
+  },
+  "provider": "Self-hosted",
+  "harness": "Custom Python loop",
+  "quantization": "Q4_K_M (4-bit GGUF)",
+  "best_uses": [
+    "Filing signed documents",
+    "Applying retention labels"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "drive.read",
+    "drive.write"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send",
+      "payment",
+      "delete"
+    ],
+    "pii_minimised": true
+  },
+  "data": {
+    "residency": "local"
+  },
+  "audit": {
+    "log": "https://example.org/audit/archive-tortoise"
+  },
+  "issued": "2026-03-01",
+  "expires": "2026-06-01",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "NUUYgmyAM9oM8Txa9CncHO8NruNpA3eqvwMVq7S9qBU",
+    "y": "V60odi3tohbrqt7cw3a7rFP3IzFyHETZlY2gUP-y4OQ"
+  },
+  "signature": "Ivhl4MTQkq+S3KE9SWfoc13BdHktVey9hcZEZ4mwdRDKH/ExnZUlY2f9bONJjaC6COb4DMaJ+zNDIhTPQfShMA=="
+}
