@@ -1,0 +1,21 @@
+{
+  "ledger-lark": [],
+  "inbox-owl": [
+    "no human approval for payments: the card cannot be Gold"
+  ],
+  "calendar-cricket": [],
+  "rumour-raven": [
+    "no accountable owner: the card fails the Named owner check and cannot rise above Unverified",
+    "quantization not recorded",
+    "no human approval for payments: the card cannot be Gold"
+  ],
+  "mystery-moth": [
+    "model or provider undisclosed: the card cannot rise above Unverified",
+    "quantization not recorded",
+    "no human approval for payments: the card cannot be Gold"
+  ],
+  "payment-pelican": [],
+  "archive-tortoise": [
+    "expired on 2026-06-01: a signed card will be Void"
+  ]
+}

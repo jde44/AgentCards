@@ -1,0 +1,7 @@
+{
+  "_comment": "DEMO ONLY - DO NOT TRUST. Throwaway key for the fictional sample binder; its private half was discarded.",
+  "kty": "EC",
+  "crv": "P-256",
+  "x": "NUUYgmyAM9oM8Txa9CncHO8NruNpA3eqvwMVq7S9qBU",
+  "y": "V60odi3tohbrqt7cw3a7rFP3IzFyHETZlY2gUP-y4OQ"
+}

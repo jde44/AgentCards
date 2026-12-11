@@ -1,0 +1,47 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "payment-pelican",
+  "name": "Payment Pelican",
+  "organisation": "Harbour & Hive Co. (fictional)",
+  "owner": "Finance Lead",
+  "role": "Supplier payments",
+  "model": {
+    "name": "Qwen3 8B Instruct"
+  },
+  "provider": "Self-hosted",
+  "harness": "LangGraph",
+  "quantization": "Q4_K_M (4-bit GGUF)",
+  "best_uses": [
+    "Preparing supplier payment runs",
+    "Matching invoices to orders"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "invoices.read",
+    "payments.request",
+    "payments.execute"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send",
+      "delete"
+    ],
+    "pii_minimised": true
+  },
+  "data": {
+    "residency": "local"
+  },
+  "audit": {
+    "log": "https://example.org/audit/payment-pelican"
+  },
+  "issued": "2026-09-20",
+  "expires": "2027-09-20",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "NUUYgmyAM9oM8Txa9CncHO8NruNpA3eqvwMVq7S9qBU",
+    "y": "V60odi3tohbrqt7cw3a7rFP3IzFyHETZlY2gUP-y4OQ"
+  },
+  "signature": "oVkyhzNGQiEZUyBlZ0YtuxkEH94sTurphmoKiZna3XrXl3+nyZRIsoSZ+Xjp/X6nj+R/v5gaeTxU69qxRHpLrA=="
+}

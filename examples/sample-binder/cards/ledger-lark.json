@@ -1,0 +1,49 @@
+{
+  "spec": "agent-card/0.2",
+  "id": "ledger-lark",
+  "name": "Ledger Lark",
+  "organisation": "Harbour & Hive Co. (fictional)",
+  "owner": "Finance Lead",
+  "role": "Bookkeeping assistant",
+  "model": {
+    "name": "Qwen3 8B Instruct"
+  },
+  "provider": "Self-hosted",
+  "harness": "llama.cpp server",
+  "quantization": "Q4_K_M (4-bit GGUF)",
+  "best_uses": [
+    "Categorising bank lines",
+    "Reconciling month-end",
+    "Drafting payment requests"
+  ],
+  "best_uses_url": "",
+  "scopes": [
+    "ledger.read",
+    "ledger.draft",
+    "payments.request"
+  ],
+  "controls": {
+    "logging": true,
+    "human_approval_for": [
+      "send",
+      "payment",
+      "delete"
+    ],
+    "pii_minimised": true
+  },
+  "data": {
+    "residency": "local"
+  },
+  "audit": {
+    "log": "https://example.org/audit/ledger-lark"
+  },
+  "issued": "2026-09-01",
+  "expires": "2027-09-01",
+  "public_key": {
+    "kty": "EC",
+    "crv": "P-256",
+    "x": "NUUYgmyAM9oM8Txa9CncHO8NruNpA3eqvwMVq7S9qBU",
+    "y": "V60odi3tohbrqt7cw3a7rFP3IzFyHETZlY2gUP-y4OQ"
+  },
+  "signature": "hmZFwBHNMznyHTy4u/xI28IV2vYnY67M7iuqgMDHNQe9V1YioO9+TAvM9IHZ8qJhQftguAYYtVOQ8074Vie/hg=="
+}

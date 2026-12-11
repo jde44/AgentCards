@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-cards"
+version = "0.3.0"
+description = "Python reference implementation of the Agent Cards spec (agent-card/0.2): verify, sign, tier, binder."
+readme = "../README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+agent-cards = "agent_cards.cli:main"
+
+[tool.setuptools]
+packages = ["agent_cards"]
